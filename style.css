@@ -1,0 +1,146 @@
+:root {
+  --bg: #0f0f14;
+  --primary: #ff9f1c;
+  --text: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+}
+
+nav {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  padding: 20px 10%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(0,0,0,0.6);
+  backdrop-filter: blur(10px);
+  z-index: 1000;
+}
+
+nav .logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  position: relative;
+}
+
+nav a::after {
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--primary);
+  transition: 0.3s;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+.home {
+  height: 100vh;
+  background: url("https://images.unsplash.com/photo-1414235077428-338989a2e8c0") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  padding: 0 10%;
+}
+
+.home-text h1 {
+  font-size: 3.5rem;
+}
+
+.home-text p {
+  margin: 15px 0;
+  opacity: 0.9;
+  color: #eeff00;
+}
+
+.home button {
+  padding: 15px 40px;
+  border: none;
+  border-radius: 30px;
+  background: var(--primary);
+  cursor: pointer;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+.home button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px var(--primary);
+}
+
+section {
+  padding: 120px 10%;
+  text-align: center;
+}
+
+h2 {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+  gap: 30px;
+}
+
+.menu-card {
+  background: #1a1a22;
+  border-radius: 20px;
+  overflow: hidden;
+  transition: 0.4s;
+}
+
+.menu-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.menu-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 25px rgba(255,159,28,0.5);
+}
+
+.about-box {
+  max-width: 700px;
+  margin: auto;
+  opacity: 0.9;
+}
+
+footer {
+  padding: 30px;
+  background: #000;
+  opacity: 0.6;
+}
+
+
+
